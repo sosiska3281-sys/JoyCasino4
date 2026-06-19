@@ -1,0 +1,29 @@
+name: JoyCasino
+version: '1.0.0'
+main: me.joycasino.JoyCasino
+api-version: '1.21'
+description: Casino plugin with Crash, Wheel, Thimblerig, Horse Racing and Treasure games.
+authors: [JoyCasino]
+
+softdepend:
+  - Vault
+  - CMI
+  - PlaceholderAPI
+
+permissions:
+  joycasino.use:
+    description: Позволяет игрокам использовать казино.
+    default: true
+  joycasino.admin:
+    description: Позволяет администраторам перезагружать конфиг и использовать редактор GUI.
+    default: op
+
+commands:
+  casino:
+    description: Открывает главное меню JoyCasino.
+    usage: /casino [reload|top|history [игрок]|stats [игрок]]
+    permission: joycasino.use
+  gui:
+    description: Команды управления графическим интерфейсом.
+    usage: /gui editor <название_меню>
+    permission: joycasino.admin

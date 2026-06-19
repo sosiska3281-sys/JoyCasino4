@@ -1,0 +1,509 @@
+settings:
+  prefix: "<gradient:#52b788:#d8f3dc>[JoyCasino]</gradient> "
+  main-menu-title: "<gradient:#1b4332:#52b788>✦ Игровой зал JoyCasino ✦</gradient>"
+  bet-menu-title: "<gradient:#1b4332:#52b788>✦ Выбор ставки ✦</gradient>"
+  default-bet: 0.0
+  bet-step-small: 10000.0
+  bet-step-large: 100000.0
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# GUIS — макеты визуальных меню. Редактируйте через /gui editor <название_меню>
+# Ключи верхнего уровня (main, и т.д.) — это названия для команды /gui editor.
+# slots: каждый ключ — номер слота (0-53), значение — параметры предмета.
+# id игровых кнопок: crash, wheel, thimblerig, racing, treasure, coinflip
+# id декоративных элементов: deco_lime, deco_darkgreen, deco_black
+# ═══════════════════════════════════════════════════════════════════════════════
+guis:
+  main:
+    title: "<gradient:#1b4332:#52b788>✦ Игровой зал JoyCasino ✦</gradient>"
+    size: 54
+    slots:
+      # ─── Верхняя строка (шиммер) ────────────────────────────────────────────
+      0:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      1:
+        id: "deco_darkgreen"
+        material: "GREEN_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      2:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      3:
+        id: "deco_darkgreen"
+        material: "GREEN_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      4:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      5:
+        id: "deco_darkgreen"
+        material: "GREEN_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      6:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      7:
+        id: "deco_darkgreen"
+        material: "GREEN_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      8:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      # ─── Строка 2 (рамка) ───────────────────────────────────────────────────
+      9:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      10:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      11:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      12:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      13:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      14:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      15:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      16:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      17:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      # ─── Строка 3 (КРАШ, КОЛЕСО, НАПЕРСТКИ) ────────────────────────────────
+      18:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      19:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      20:
+        id: "crash"
+        material: "TNT"
+        name: "<gradient:#52b788:#d8f3dc><bold>✦ КРАШ ✦</bold></gradient>"
+        lore:
+          - "<#95d5b2>Коэффициент растёт — заберите"
+          - "<#95d5b2>ставку до взрыва!"
+          - ""
+          - "<gradient:#A8E6CF:#d8f3dc>➜ Нажмите для выбора ставки"
+      21:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      22:
+        id: "wheel"
+        material: "EMERALD"
+        name: "<gradient:#52b788:#d8f3dc><bold>✦ КОЛЕСО ФОРТУНЫ ✦</bold></gradient>"
+        lore:
+          - "<#95d5b2>Крутите колесо и испытайте удачу!"
+          - "<#52b788>Выпадет нужный предмет — вы богаты."
+          - ""
+          - "<gradient:#A8E6CF:#d8f3dc>➜ Нажмите для выбора ставки"
+      23:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      24:
+        id: "thimblerig"
+        material: "CAULDRON"
+        name: "<gradient:#52b788:#d8f3dc><bold>✦ НАПЕРСТКИ ✦</bold></gradient>"
+        lore:
+          - "<#95d5b2>Следите за котлом с алмазом"
+          - "<#52b788>и угадайте, где он спрятан!"
+          - ""
+          - "<gradient:#A8E6CF:#d8f3dc>➜ Нажмите для выбора ставки"
+      25:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      26:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      # ─── Строка 4 (СКАЧКИ, КЛАД, МОНЕТКА) ──────────────────────────────────
+      27:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      28:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      29:
+        id: "racing"
+        material: "LEATHER_HORSE_ARMOR"
+        name: "<gradient:#52b788:#d8f3dc><bold>✦ КОННЫЕ СКАЧКИ ✦</bold></gradient>"
+        lore:
+          - "<#95d5b2>Поставьте на лошадь и болейте"
+          - "<#52b788>за неё до самого финиша!"
+          - ""
+          - "<gradient:#A8E6CF:#d8f3dc>➜ Нажмите для выбора ставки"
+      30:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      31:
+        id: "treasure"
+        material: "DIAMOND"
+        name: "<gradient:#52b788:#d8f3dc><bold>✦ КЛАД ✦</bold></gradient>"
+        lore:
+          - "<#95d5b2>Раскапывайте блоки песка."
+          - "<#52b788>Найдите алмазы — но не ТНТ!"
+          - ""
+          - "<gradient:#A8E6CF:#d8f3dc>➜ Нажмите для выбора ставки"
+      32:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      33:
+        id: "coinflip"
+        material: "SUNFLOWER"
+        name: "<gradient:#ffe259:#ffa751><bold>✦ МОНЕТКА ✦</bold></gradient>"
+        lore:
+          - "<gold>Брось монетку и испытай удачу!"
+          - "<yellow>Угадай — Орёл или Решка?"
+          - "<gold>Шанс удвоить ставку за секунду."
+          - ""
+          - "<gradient:#ffe259:#ffa751>➜ Нажмите для выбора ставки"
+      34:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      35:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      # ─── Строка 5 (рамка) ───────────────────────────────────────────────────
+      36:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      37:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      38:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      39:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      40:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      41:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      42:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      43:
+        id: "deco_black"
+        material: "BLACK_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      44:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      # ─── Нижняя строка (шиммер) ─────────────────────────────────────────────
+      45:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      46:
+        id: "deco_darkgreen"
+        material: "GREEN_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      47:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      48:
+        id: "deco_darkgreen"
+        material: "GREEN_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      49:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      50:
+        id: "deco_darkgreen"
+        material: "GREEN_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      51:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      52:
+        id: "deco_darkgreen"
+        material: "GREEN_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+      53:
+        id: "deco_lime"
+        material: "LIME_STAINED_GLASS_PANE"
+        name: " "
+        lore: []
+
+games:
+  crash:
+    min-bet: 1000.0
+    crash-step-chance: 0.05
+    multiplier-step: 0.1
+    tick-interval: 20
+    sounds:
+      tick: "entity.experience_orb.pickup"
+      cashout: "entity.player.levelup"
+      lose: "entity.generic.explode"
+
+  wheel:
+    min-bet: 1000.0
+    animation-start-speed: 2
+    animation-steps: 40
+    sounds:
+      spin: "block.note_block.hat"
+      win: "entity.player.levelup"
+      lose: "entity.villager.no"
+    items:
+      netherite:
+        chance: 1.0
+        multiplier: 5.0
+      diamond:
+        chance: 20.0
+        multiplier: 2.0
+      emerald:
+        chance: 22.0
+        multiplier: 1.5
+      gold:
+        chance: 30.0
+        multiplier: 1.5
+      iron:
+        chance: 15.0
+        multiplier: 0.5
+      coal:
+        chance: 7.0
+        multiplier: 0.0
+      copper:
+        chance: 5.0
+        multiplier: 0.0
+
+  thimblerig:
+    min-bet: 1000.0
+    win-multiplier: 2.0
+    shuffle-steps: 10
+    shuffle-speed: 15
+    reveal-ticks: 60
+    sounds:
+      shuffle: "block.barrel.open"
+      reveal: "block.note_block.chime"
+      win: "entity.player.levelup"
+      lose: "entity.villager.no"
+
+  racing:
+    min-bet: 1000.0
+    race-tick-interval: 10
+    place-multipliers:
+      first: 2.0
+      second: 1.5
+      third: 1.0
+      fourth: 0.5
+    horses:
+      red:
+        step-chance: 0.4
+        display-name: "<red>Красная"
+      blue:
+        step-chance: 0.4
+        display-name: "<blue>Синяя"
+      green:
+        step-chance: 0.4
+        display-name: "<green>Зелёная"
+      yellow:
+        step-chance: 0.4
+        display-name: "<yellow>Жёлтая"
+      purple:
+        step-chance: 0.4
+        display-name: "<light_purple>Фиолетовая"
+      orange:
+        step-chance: 0.4
+        display-name: "<gold>Оранжевая"
+    sounds:
+      start: "entity.horse.gallop"
+      finish: "entity.player.levelup"
+      lose: "entity.villager.no"
+
+  treasure:
+    min-bet: 1000.0
+    tnt-count: 2
+    diamond-count: 3
+    diamond-multiplier: 2.0
+    iron-multiplier: 1.0
+    sounds:
+      dig: "block.sand.break"
+      explosion: "entity.generic.explode"
+      win: "entity.player.levelup"
+
+  coinflip:
+    min-bet: 1000.0
+    win-chance: 40.0
+    win-multiplier: 2.0
+    flip-animation-steps: 12
+    flip-speed-ticks: 3
+    sounds:
+      spin: "block.wooden_button.click_on"
+      win: "entity.player.levelup"
+      lose: "entity.villager.no"
+    sides:
+      heads: "<gradient:#52b788:#74c69d>✦ ОРЁЛ ✦</gradient>"
+      tails: "<gradient:#ffadad:#ffd6a5>✦ РЕШКА ✦</gradient>"
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# СООБЩЕНИЯ — все тексты игрокам. Поддерживается MiniMessage-форматирование.
+# Плейсхолдеры: {min}, {bet}, {mult}, {amount}, {side}, {menu}
+# ═══════════════════════════════════════════════════════════════════════════════
+СООБЩЕНИЯ:
+
+  # ─── Общие ─────────────────────────────────────────────────────────────────
+  only-players: "<red>Эта команда только для игроков."
+  no-permission: "<red>У вас нет прав!"
+  no-access: "<red>У вас нет доступа к казино."
+  already-in-game: "<red>Вы уже участвуете в игре!"
+  config-reloaded: "<gradient:#52b788:#d8f3dc>Конфигурация успешно перезагружена.</gradient>"
+  insufficient-funds: "<red>Недостаточно средств на балансе!"
+  min-bet: "<red>Минимальная ставка: <white>{min}"
+  withdraw-failed: "<red>Не удалось списать ставку."
+
+  # ─── GUI Редактор ───────────────────────────────────────────────────────────
+  gui-editor-opened: "<gradient:#52b788:#d8f3dc>Редактор GUI '{menu}' открыт.</gradient> <gray>Перетащите предметы, затем закройте окно для сохранения."
+  gui-editor-saved: "<gradient:#52b788:#d8f3dc>Макет '{menu}' сохранён и применён!</gradient>"
+  gui-not-found: "<red>GUI '{menu}' не найден в конфигурации. Доступные: <white>{available}"
+
+  # ─── КРАШ ──────────────────────────────────────────────────────────────────
+  crash-cashout-chat: "<gradient:#52b788:#d8f3dc>Кэшаут!</gradient> <#95d5b2>Множитель: <white>{mult}x <#95d5b2>| Выигрыш: <white>{amount}"
+  crash-cashout-title: "<gradient:#52b788:#d8f3dc>КЭШАУТ!</gradient>"
+  crash-cashout-sub: "<white>{mult}x ➜ {amount}"
+  crash-crashed-chat: "<red>КРАШ! <gray>Множитель: <white>{mult}x <gray>— ставка сгорела."
+  crash-crashed-title: "<red>КРАШ!"
+  crash-crashed-sub: "<gray>Ставка сгорела. Множитель: {mult}x"
+
+  # ─── КОЛЕСО ФОРТУНЫ ────────────────────────────────────────────────────────
+  wheel-win-chat: "<gradient:#52b788:#d8f3dc>Победа!</gradient> <#95d5b2>Колесо: {item} <white>({mult}x) <#95d5b2>Выигрыш: <white>{amount}"
+  wheel-win-title: "<gradient:#52b788:#d8f3dc>ПОБЕДА!</gradient>"
+  wheel-win-sub: "{item} <white>➜ {amount}"
+  wheel-lose-chat: "<red>Проигрыш! <gray>Колесо: {item} — ставка сгорела."
+  wheel-lose-title: "<red>ПРОИГРЫШ"
+  wheel-lose-sub: "{item}"
+
+  # ─── НАПЕРСТКИ ─────────────────────────────────────────────────────────────
+  thimblerig-remember: "<gradient:#52b788:#d8f3dc>Запомните котёл с алмазом!</gradient>"
+  thimblerig-choose: "<#d8f3dc>Выберите котёл, под которым спрятан алмаз!"
+  thimblerig-win-chat: "<gradient:#52b788:#d8f3dc>Верно!</gradient> <#95d5b2>Выигрыш: <white>{amount} <gray>(x{mult})"
+  thimblerig-win-title: "<gradient:#52b788:#d8f3dc>УГАДАЛИ!</gradient>"
+  thimblerig-win-sub: "<white>Выигрыш: {amount}"
+  thimblerig-lose-chat: "<red>Не угадали! <gray>Алмаз был под другим котлом. Ставка сгорела."
+  thimblerig-lose-title: "<red>НЕ УГАДАЛИ!"
+  thimblerig-lose-sub: "<gray>Ставка сгорела."
+
+  # ─── КОННЫЕ СКАЧКИ ─────────────────────────────────────────────────────────
+  racing-bet-placed: "<gradient:#52b788:#d8f3dc>Ставка принята!</gradient> <#95d5b2>Лошадь: {horse} <#95d5b2>| Ставка: <white>{amount}"
+  racing-started: "<gradient:#52b788:#d8f3dc>Гонка началась! Вперёд!</gradient>"
+  racing-win-chat: "<gradient:#52b788:#d8f3dc>{horse} — {place}-е место!</gradient> <#95d5b2>x{mult} | Выигрыш: <white>{amount}"
+  racing-win-title: "<gradient:#52b788:#d8f3dc>{place}-е место!</gradient>"
+  racing-win-sub: "{horse} <white>➜ {amount}"
+  racing-lose-chat: "<red>{horse} — {place}-е место. <gray>Ставка сгорела."
+  racing-lose-title: "<red>{place}-е место"
+  racing-lose-sub: "{horse} <gray>➜ проигрыш"
+
+  # ─── КЛАД ──────────────────────────────────────────────────────────────────
+  treasure-closed: "<red>Вы закрыли инвентарь! <gray>Ставка сгорела."
+  treasure-board-reveal: "<gray>Под песком было: {board}"
+  treasure-diamond-chat: "<gradient:#52b788:#d8f3dc>Алмаз!</gradient> <#95d5b2>+{mult}x ➜ Итого: <white>{current}x <#95d5b2>| Потенциал: <white>{amount}"
+  treasure-iron-chat: "<#95d5b2>Железо! <gray>+{mult}x ➜ Итого: <white>{current}x <gray>| Потенциал: <white>{amount}"
+  treasure-tnt-chat: "<red>💥 ТНТ! <gray>Ставка сгорела. Множитель был: {current}x"
+  treasure-tnt-title: "<red>ВЗРЫВ!"
+  treasure-tnt-sub: "<gray>Ставка {amount} сгорела."
+  treasure-cashout-chat: "<gradient:#52b788:#d8f3dc>Клад забран!</gradient> <#95d5b2>x{current} | Выигрыш: <white>{amount}"
+  treasure-cashout-title: "<gradient:#52b788:#d8f3dc>КЛАД НАЙДЕН!</gradient>"
+  treasure-cashout-sub: "<white>{current}x ➜ {amount}"
+
+  # ─── МОНЕТКА ───────────────────────────────────────────────────────────────
+  coinflip-win-chat: "<gradient:#ffe259:#ffa751>Монетка!</gradient> <#95d5b2>Выпало: {side} <#95d5b2>| Выигрыш: <white>{amount}"
+  coinflip-win-title: "<gradient:#ffe259:#ffa751>ПОБЕДА!</gradient>"
+  coinflip-win-sub: "{side} <white>➜ {amount}"
+  coinflip-lose-chat: "<red>Не повезло! <gray>Выпало: {side} — ставка сгорела."
+  coinflip-lose-title: "<red>ПРОИГРЫШ"
+  coinflip-lose-sub: "{side}"
